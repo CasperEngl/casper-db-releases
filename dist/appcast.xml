@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel><title>Casper DB</title><item>
+<title>Casper DB 0.1.0</title>
+<sparkle:version>0.1.0</sparkle:version>
+<sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/CasperEngl/casper-db-releases/releases/download/v0.1.0/Casper-DB-macos-arm64.zip"
+ length="28103714" type="application/octet-stream" sparkle:edSignature="+KWd4bCz9wVusHyVdVSpOvG5NUQeCh3aLjatUeIh7qj15NhICzM60CnT6U+m9z4RFszeTG9OkMRpbF6gTS6PAA=="/>
+</item></channel></rss>
